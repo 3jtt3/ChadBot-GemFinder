@@ -1,0 +1,2 @@
+timestamp_utc,bot_name,chain,token_address,pair_address,dex_id,base_symbol,quote_symbol,price_usd,liquidity_usd,fdv,pair_age_min,vol_m5,vol_h1,tx_buys_m5,tx_sells_m5,score,pair_url
+2026-01-29T19:29:32+00:00,ChadBot GemFinder,solana,2JXfWUcnqvoRnCpKi6tp1V6ycGiFhMpUxikGrwHGpump,A2h9ygbpP5X4soi7tvkw1QrextQJy1Ztd78oVvdaWWGH,pumpswap,BISCUIT,SOL,0.0001782,38640.81,178269,24.66,41290.24,232573.58,349,313,72,https://dexscreener.com/solana/a2h9ygbpp5x4soi7tvkw1qrextqjy1ztd78ovvdawwgh
